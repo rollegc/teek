@@ -63,20 +63,14 @@ const teekConfig = defineTeekConfig({
   // author: { name: "Teeker", link: "https://github.com/Kele-Bingtang" },
   blogger: {
     // 博主信息，显示在首页侧边栏
-    avatar: "/img/xyy.webp",  //侧边栏个人头像
+    avatar: "/img/gc.webp",  //侧边栏个人头像
     shape: "circle-rotate", // 头像风格：square 为方形头像，circle 为圆形头像，circle-rotate 可支持鼠标悬停旋转
-    name: "One", // 侧边栏个人昵称
-    slogan: "明心静性，爱自己", // 侧边栏个人座右铭
+    name: "罗尔", // 侧边栏个人昵称
+    slogan: "记录美好，分享热爱", // 侧边栏个人座右铭
     circleBgImg: "https://img.onedayxyy.cn/images/Teek/TeekBg/14.webp", // 侧边栏个人头像圆形背景图
     circleBgMask: false, // 头像圆形背景图是否显示遮罩层
     color: "#fff",
 
-    // 状态，仅当 shape 为 circle 相关值时有效
-    status: {
-      icon: "😜", // 状态图标
-      size: 24, // 图标大小
-      title: "有趣", // 鼠标悬停图标的提示语
-    },    
   },
 
 
@@ -350,7 +344,7 @@ export default defineConfig({
   }),
 
   extends: teekConfig,
-  title: "One", //左上角网站名称
+  title: "罗尔", //左上角网站名称
   description: description,
   
   cleanUrls: true,  //设置为true就是让链接后不默认添加.html
@@ -526,6 +520,7 @@ export default defineConfig({
                   { folderName: "85.兴趣", prefix: "/xingqu/$uuid5", removeLevel: 99}, // 清空前缀并且添加前缀使用随机数
                   { folderName: "90.关于", prefix: "/about/$uuid5", removeLevel: 99}, // 清空前缀并且添加前缀使用随机数
                   { folderName: "100.Teek", prefix: "/teek/$uuid5", removeLevel: 99}, // 清空前缀并且添加前缀使用随机数
+                  { folderName: "110.gc", prefix: "/gc/$uuid5", removeLevel: 99}, // 清空前缀并且添加前缀使用随机数
                   // { folderName: "105.博客搭建", prefix: "/blog/$uuid5", removeLevel: 99}, // 清空前缀并且添加前缀使用随机数
                   // { folderName: "40.专题/10.博客搭建/45.静态站点构建器", prefix: "/zhuanti/$uuid5", removeLevel: 99}, // 清空前缀并且添加前缀使用随机数
                   // { folderName: "40.专题/10.博客搭建/45.静态站点构建器", prefix: "/zhuanti", clear: true }, // 清空前缀并且添加前缀使用随机数

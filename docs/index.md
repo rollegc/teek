@@ -1,27 +1,17 @@
 ---
 layout: home
 
-title: One
-titleTemplate: 明心静性，爱自己
+title: 罗尔
+titleTemplate: 记录美好，分享热爱
 
 tk:
   teekHome: false
-  features: # 可选的
+  //features: # 可选的
     - title: 初见
       details: 茫茫人海，我们相遇
       link: / # 可选
       # imgUrl: /img/web.png # 可选
       image: /img/xyy-1.webp # 可选
-    - title: 幸福
-      details: 与你一起，真的幸福
-      link: /
-      # imgUrl: /img/ui.png
-      image: /img/xyy-2.webp
-    - title: 后来
-      details: 再见竟是，再也不见
-      link: /
-      # imgUrl: /img/other.png
-      image: /img/xyy-3.webp     
 
 hero:
   name: Teek
